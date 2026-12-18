@@ -1,4 +1,4 @@
-# ZombieDoom
+# Zombie Doom
 
 ZombieDoom is a small 2D zombie game I made with Java.
 
